@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tech Products - Project Report</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f6fbff;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: #0b72b9;
+      color: white;
+      padding: 22px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 28px; }
+    header p { margin: 6px 0; font-weight: 500; opacity: 0.95; }
+
+    .container {
+      max-width: 980px;
+      margin: 22px auto;
+      background: white;
+      padding: 28px;
+      border-radius: 10px;
+      box-shadow: 2px 6px 18px rgba(4,18,29,0.08);
+    }
+
+    h2 { color: #0b72b9; margin-top: 26px; }
+    p { margin: 8px 0; font-size: 16px; color: #333; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+    table, th, td { border: 1px solid #e6e9ee; padding: 10px; text-align: left; }
+    th { background: #eaf4ff; color: #0b72b9; font-weight: 600; }
+
+    ul { margin-left: 18px; }
+    .container1 { display:flex; justify-content:center; flex-wrap:wrap; gap: 20px; padding: 16px 0; }
+    .box1 {
+      padding: 16px;
+      background-color: white;
+      border-radius: 10px;
+      border: 1px solid #e6e9ee;
+      box-shadow: 0 6px 12px rgba(10,40,80,0.03);
+      width: 260px;
+      text-align: center;
+    }
+    .box1 p { margin: 10px 0; font-size: 15px; font-weight: 500; color:#333; }
+    .box1 img { border-radius: 8px; width:100%; height:160px; object-fit:cover; }
+
+    pre {
+      background: #f3f7fb;
+      padding: 14px;
+      border-radius: 8px;
+      overflow-x: auto;
+      border: 1px solid #e8f0fa;
+    }
+
+    .screens {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+      gap: 18px;
+      margin-top: 12px;
+    }
+    .screen-card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 8px;
+      border: 1px solid #eef4fb;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(10,40,80,0.03);
+    }
+    .screen-card img { width:100%; height:150px; object-fit:cover; border-radius:6px; }
+    .screen-card p { margin:10px 0 0; font-weight:600; color:#0b72b9; }
+
+    footer.project-footer {
+      margin-top: 26px;
+      padding: 18px;
+      border-top: 1px dashed #e6eef9;
+      color: #666;
+      font-size: 14px;
+    }
+
+    @media (max-width:700px){
+      header h1{ font-size:20px; }
+      .container{ padding:18px; margin: 14px; }
+      .box1{ width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tech Products — Project Report</h1>
+    <p>Duration: 9th - 13 December, 2025 &nbsp; | &nbsp; Developed by: Vetri IT Systems Pvt Ltd</p>
+  </header>
+
+  <div class="container">
+    <h2>Executive Summary</h2>
+    <p>
+      The Tech Products project is a responsive, user-focused e-commerce website built to showcase and sell
+      consumer electronics — smartphones, laptops, accessories, home appliances, and IoT devices. The platform
+      focuses on fast browsing, persuasive product pages. It is optimized for desktop and mobile.
+    </p>
+
+    <h2>Project Team</h2>
+    <table>
+      <tr><th>Role</th><th>Name</th></tr>
+      <tr><td>Project Manager</td><td>Alagumari</td></tr>
+      <tr><td>Designer</td><td>Malathy</td></tr>
+      <tr><td>Developer</td><td>Karthika M</td></tr>
+      <tr><td>Tester</td><td>Yogavarshini</td></tr>
+    </table>
+
+    <h2>Technology Stack</h2>
+    <table>
+      <tr><th>Frontend</th><td>HTML, CSS, JavaScript</td></tr>
+      <tr><th>Server</th><td>Ngnix, Gunicorn, VPS</td></tr>
+    </table>
+
+    <h2>Project Scope</h2>
+    <ul>
+      <li><strong>Product Catalog</strong> — categories, product cards, detailed product pages, images & specs</li>
+      <li><strong>Secure Payment</strong> — payment gateway integration & order confirmation</li>
+      <li><strong>Authentication</strong> — signup/login, social login (optional), profile & order history</li>
+      <li><strong>Performance & SEO</strong> — optimized images, lazy loading, metadata for SEO</li>
+    </ul>
+
+    <h2>Project Modules</h2>
+    <table>
+      <tr><th>Module</th><th>Description</th></tr>
+      <tr><td>Landing / Home Page</td><td>Hero promotion, featured categories, best-sellers, banners</td></tr>
+      <tr><td>Products Listing</td><td>Grid/list view with filters, sort, pagination</td></tr>
+      <tr><td>Product Detail</td><td>Images, specs, reviews, related products</td></tr>
+      <tr><td>Cart & Checkout</td><td>Secure checkout flow, coupon codes, order summary</td></tr>
+      <tr><td>User Account</td><td>Profile, addresses, order history, wishlist</td></tr>
+    </table>
+
+    <h2>Sample base template (snippet)</h2>
+    <pre>
+&lt;header class="site-header"&gt;
+  &lt;div class="logo"&gt;&lt;img src="logo.png" alt="Brand"&gt;&lt;/div&gt;
+  &lt;nav&gt;
+    &lt;a href="index.html"&gt;Home&lt;/a&gt;
+    &lt;a href="products.html"&gt;Products&lt;/a&gt;
+    &lt;a href="about.html"&gt;About&lt;/a&gt;
+    &lt;a href="contact.html"&gt;Contact&lt;/a&gt;
+  &lt;/nav&gt;
+  &lt;div class="header-actions"&gt;
+    &lt;input placeholder="Search products..." /&gt;
+    &lt;a href="cart.html"&gt;Cart (0)&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/header&gt;
+    </pre>
+
+    <h2>Project Screenshots</h2>
+    <div class="screens">
+      <div class="screen-card">
+        <img src="home-page.jpeg" alt="Home">
+        <p>Home — hero & featured categories</p>
+      </div>
+      <div class="screen-card">
+        <img src="product-page.jpeg" alt="Products">
+        <p>Product</p>
+      </div>
+      <div class="screen-card">
+        <img src="about-page.jpeg" alt="Product">
+        <p>About Us</p>
+      </div>
+      <div class="screen-card">
+        <img src="blogs-page.jpeg" alt="Cart">
+        <p>Blogs</p>
+      </div>
+    </div>
+
+    <h2>Conclusion</h2>
+    <p>
+      The Tech Products website delivers a modern, mobile-first e-commerce experience built to scale.
+      With a modular backend, performant frontend, secure payment processing, the platform is ready
+      for pilot launches and incremental feature rollouts (promotions, recommendations, loyalty program).
+    </p>
+
+    <footer class="project-footer">
+      <strong>Contact:</strong> info@vetriit.com &nbsp; | &nbsp; Phone: +91 8879438031 &nbsp; | &nbsp; &copy; 2025 Vetri IT Systems Pvt Ltd
+    </footer>
+  </div>
+</body>
+</html>
